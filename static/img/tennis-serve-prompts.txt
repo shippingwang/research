@@ -1,0 +1,29 @@
+Generation mode: built-in image_gen
+Asset: tennis-serve-kinetic-chain.png
+
+Grounded serve / lean athlete / horizontal baseline edit prompt
+
+Use case: precise-object-edit / scientific-educational.
+Edit this existing approved eight-panel RED-CLAY tennis serve teaching plate. Preserve all eight stage layouts, serving-arm/racket poses especially CORRECTED05 and APPROVED06, same right-handed continental grip, cameras, ball positions01–06, no ball07/08, useful Chinese anatomy labels, restrained color arrows and detailed realistic rendering. Only apply requested finishing corrections below. Do not redesign the serving mechanics.
+
+1. TITLE:
+Replace ONLY main top Chinese title "发球" with exact English "SERVE", uppercase, refined bold black sans serif, centered with same subtle teal side rules. Do NOT translate stage headings or other existing Chinese labels.
+
+2. REMOVE FOOTER:
+Delete ENTIRE bottom green gradient band and ALL bottom kinetic-chain text "脚与腿 → 骨盆与躯干 → 肩与上臂 → 前臂与手 → 球拍". No replacement slogan, caption, diagram or text. Finish plate cleanly just below eight-panel grid with a narrow ivory margin. Remove green footer shape itself, not just letters. Preserve feet, shoes and clay ground in every panel.
+
+3. COURT BASELINE05 AND06:
+In BOTTOM LEFT05 and BOTTOM SECOND06, replace the long diagonal / near-vertical white ground stripe with a true HORIZONTAL WHITE BASELINE, PARALLEL TO IMAGE BOTTOM EDGE, running left-to-right across red clay. These are rear three-quarter views: the baseline runs across the player's serve direction, NOT away toward net. Straight white stripe on ground with slight depth thickness only. NO diagonal stripe, NO perspective line running away/up-right, NO extra sideline. Place just ahead of toes on ground with clear spacing, not cutting legs. Preserve rear camera and full-body scale.
+Keep red clay and ONLY baseline ground marks everywhere. No net, no scenery, no other court lines.
+
+4. CONSISTENT NO-JUMP SERVE THROUGH04–06:
+Make this a GROUNDED technical demonstration. No frame may have BOTH FEET IN THE AIR. In04 source athlete floats above ground; adjust LOWER BODY / ground contact so at least the lead foot's forefoot and toes clearly TOUCH clay with a contact shadow. Leg extension can lift heels with toes anchored, but no air gap beneath both shoes.05/06 must continue SAME grounded movement, not inexplicably land after04.
+Preserve EXACT05 and06 upper-body/shoulder/elbow/forearm/hand/racket configurations. Do not lower the reaching arm, re-bend05 elbow beside head, or revert earlier mistakes. Adjust lower body and ground contact only as needed.01–03 already grounded, retain.07 keep grounded follow-through weight on lead foot;08 lead foot remains clearly supporting weight, trailing leg may lift naturally as balance, this is not a jump.
+In04 move the short ground-reaction arrows beside feet if needed so arrows do not create an illusion of feet hovering on arrows. Stable believable toe-to-clay contact and compact contact shadow, no vertical motion streaks.
+Since this is no longer a jump/landing sequence, change ONLY08 heading from "落地与回位" to "平衡与回位", caption from "左脚落地，右腿后摆，恢复平衡" to "左脚支撑，右腿后摆，恢复平衡". Preserve07/08 poses.
+
+5. LEANER ATHLETE IN ALL EIGHT:
+Same man, same face/hair, clothing, proportions and identical joint/racket positions, but make physique SLIM, LEAN and naturally athletic rather than heavily muscled bodybuilder. Reduce bulk of deltoids, biceps, forearms, chest and thighs consistently by about15–20%. Long clean limbs, narrower shoulders/torso, softer natural muscle contours. Retain useful translucent pelvis/shoulder overlays but remove exaggerated bulging muscle volumes and exaggerated striations. Do not convert to skinny skeletal figure or flat icons. Keep sophisticated realistic fabric, skin, anatomy and clay texture.
+
+No other changes. No new explanations, chatty text, subtitles, advice or footers. Exact title "SERVE"; eight original stages with08 wording adjusted to grounded balance. Preserve ball01–06, NONE07/08. Horizontal baseline in05/06, grounded no-jump mechanics and lean consistent athlete.
+
