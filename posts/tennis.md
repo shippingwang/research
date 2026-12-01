@@ -1,8 +1,8 @@
 ---
-title: tennis 
-date: 2026-10-22
+title: Tennis Serve Continental Grip
+date: 2026-12-01
 tags: [tennis]
-summary: 网球
+summary: 网球发球 · 大陆式握拍
 ---
 
 最近一年在学习网球，发球这里一直很“怂”，完整动作不熟悉，打得质量很差
@@ -25,7 +25,7 @@ summary: 网球
 
 图示中的动力链、双肩翻转及肩内旋要点参考 [Elliott：Biomechanics and tennis（2006）](https://web.as.uky.edu/biology/faculty/cooper/Physics%20in%20sports-movement%20and%20health/Biomechanics%20and%20tennis.pdf)。 这篇文章居然是我呆过的UKY的体育文...
 
-Gemini给我看的这个视频很好 https://www.youtube.com/watch?v=HsnXfnsy3C8 ，讲解的也很到位，这里面的两个新手误区是非常契合我自己的
+Gemini给我看的这个视频很好 [https://www.youtube.com/watch?v=HsnXfnsy3C8](https://www.youtube.com/watch?v=HsnXfnsy3C8)，讲解的也很到位，这里面的两个新手误区是非常契合我自己的
 1. 球不是直直的拍过去的。确实要完成线路 大脑首先想的是 拍子和球 垂直90度击打。但其实，球的动能是一瞬间的接触传递过去的，并不需要90度，切线的方向不重要（带来的旋转而不是路线），给球带来动能路线的是挥拍的轨迹
 2. 各种点位，不如胳膊肩膀要在上面做动作
 
