@@ -33,3 +33,7 @@ summary: 中东奇怪的绿洲
 
 ![贝卡谷地](img/lebanon_bekaa_valley.jpeg)
 
+----
+本文的观点无AI设计
+本文中的图由gemini nano banana生成 平均每张图微调5次，风格灵感来自上次去菲律宾坐飞机拿到的杂志插图
+本文中的文字由豆包生成 50%左右
